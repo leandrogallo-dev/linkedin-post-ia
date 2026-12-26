@@ -1,7 +1,6 @@
-# linkedin-post-ia
-Generador de posts de LinkedIn sobre IA, ML, SQL y Python: texto con Ollama (qwen2.5:1.5b) e infografías creadas con Python, con temas y diseños aleatorios.
-=======
-# Generador de posts de LinkedIn (Ollama + Python)
+## Generador de posts de LinkedIn sobre IA, ML, SQL y Python: texto con Ollama (qwen2.5:1.5b) e infografías creadas con Python, con temas y diseños aleatorios.
+
+## Generador de posts de LinkedIn (Ollama + Python)
 
 Crea `post.txt` (descripción), `imagen.png` (infografía) y `contenido.json`.
 Ollama escribe el texto; la imagen la dibuja Python, porque qwen2.5 no genera imágenes.
