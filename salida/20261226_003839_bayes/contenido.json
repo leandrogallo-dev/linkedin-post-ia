@@ -1,0 +1,29 @@
+{
+  "titulo": "¿Sabías que... Teorema de Bayes?",
+  "subtitulo": "La ciencia del razonamiento basado en datos.",
+  "tarjetas": [
+    {
+      "titulo": "Evidencia y hipótesis",
+      "texto": "Actualiza la probabilidad de una hipótesis con nueva evidencia."
+    },
+    {
+      "titulo": "Independencia condicional",
+      "texto": "Naive Bayes supone independencia condicional."
+    },
+    {
+      "titulo": "Prueba de Bayes",
+      "texto": "El teorema de Bayes es una herramienta fundamental en la inferencia estadística."
+    },
+    {
+      "titulo": "Aplicaciones",
+      "texto": "Utiliza en análisis de datos, diagnóstico médico y muchas más áreas."
+    }
+  ],
+  "conclusion": "Recuerda: La probabilidad de una hipótesis aumenta con la evidencia.",
+  "descripcion": "¿Sabías que... Teorema de Bayes? En este post, descubre cómo la evidencia actualiza la probabilidad de una hipótesis. Además, conoce la importancia del Naive Bayes y cómo este teorema se aplica en diversas áreas. ¡Recuerda: la probabilidad de una hipótesis aumenta con la evidencia.",
+  "hashtags": [
+    "#BayesTheorem",
+    "#DataScience",
+    "#StatisticalInference"
+  ]
+}

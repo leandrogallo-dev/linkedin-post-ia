@@ -1,0 +1,3 @@
+¿Sabías que... Teorema de Bayes? En este post, descubre cómo la evidencia actualiza la probabilidad de una hipótesis. Además, conoce la importancia del Naive Bayes y cómo este teorema se aplica en diversas áreas. ¡Recuerda: la probabilidad de una hipótesis aumenta con la evidencia.
+
+#BayesTheorem #DataScience #StatisticalInference

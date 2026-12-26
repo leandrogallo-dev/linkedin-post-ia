@@ -1,0 +1,3 @@
+Los árboles de decisión son un método poderoso para la predicción, pero también pueden ser susceptibles a la sobreajuste. ¿Cómo puedes utilizarlos para mejorar tu modelo de aprendizaje automático?
+
+#MachineLearning #DecisionTrees #PredictiveAnalytics

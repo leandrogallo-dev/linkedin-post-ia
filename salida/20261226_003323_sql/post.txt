@@ -1,0 +1,3 @@
+¿Cuál es el mejor método para vaciar una tabla en SQL? TRUNCATE o DELETE? Explora las diferencias entre ambos métodos en este post sobre DELETE vs TRUNCATE en SQL.
+
+#sql #delete #truncate #sqlserver #database

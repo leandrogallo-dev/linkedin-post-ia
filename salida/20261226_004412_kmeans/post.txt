@@ -1,0 +1,3 @@
+El K-Means Clustering es un algoritmo de aprendizaje automático utilizado para agrupar datos sin etiquetas. Este post te explica cómo elegir k, escalar variables y agrupar datos de forma eficiente. ¿Qué es el K-Means Clustering? ¿Cómo funciona este algoritmo y cómo puedes aplicarlo en tu negocio?
+
+#clustering #k-means #data-analysis #machine-learning

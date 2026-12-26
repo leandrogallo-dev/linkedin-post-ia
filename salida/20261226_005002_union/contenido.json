@@ -1,0 +1,29 @@
+{
+  "titulo": "¿Qué es la diferencia entre UNION y UNION ALL?",
+  "subtitulo": "¿Cuál es más rápido y qué incluye duplicados?",
+  "tarjetas": [
+    {
+      "titulo": "¿Qué es UNION?",
+      "texto": "Elimina duplicados en resultados."
+    },
+    {
+      "titulo": "¿Qué es UNION ALL?",
+      "texto": "No elimina duplicados, incluye todos los resultados."
+    },
+    {
+      "titulo": "¿Cuál es más rápido?",
+      "texto": "Suele ser más rápido debido a la eliminación de duplicados."
+    },
+    {
+      "titulo": "¿Qué incluye?",
+      "texto": "UNION incluye duplicados, mientras UNION ALL no."
+    }
+  ],
+  "conclusion": "Recuerda: UNION elimina duplicados, mientras UNION ALL no lo hace y suele ser más rápido.",
+  "descripcion": "¿Sabías que hay dos formas de combinar resultados en SQL? UNION y UNION ALL. UNION elimina duplicados, mientras UNION ALL no lo hace y suele ser más rápido. ¿Cuál es más adecuado para tu proyecto?",
+  "hashtags": [
+    "sql",
+    "db",
+    "programming"
+  ]
+}

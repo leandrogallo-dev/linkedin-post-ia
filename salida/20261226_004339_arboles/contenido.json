@@ -1,0 +1,29 @@
+{
+  "titulo": "Árboles de decisión: una herramienta poderosa para la predicción",
+  "subtitulo": "Dividen los datos con reglas, usan Gini o entropía y son interpretables pero pueden sobreajustar.",
+  "tarjetas": [
+    {
+      "titulo": "Dividen los datos con reglas",
+      "texto": "Árboles de decisión se utilizan para dividir los datos en subconjuntos más pequeños, facilitando la interpretación."
+    },
+    {
+      "titulo": "Usan Gini o entropía",
+      "texto": "Cada nodo del árbol evalúa la diversidad de los datos, utilizando Gini o entropía para determinar la mejor división."
+    },
+    {
+      "titulo": "Son interpretables",
+      "texto": "Los árboles de decisión son fácilmente comprendibles, permitiendo a los usuarios entender cómo se toma la decisión."
+    },
+    {
+      "titulo": "Pueden sobreajustar",
+      "texto": "Aunque son interpretables, árboles de decisión pueden sobreajustarse, lo que significa que pueden no reflejar la realidad del ente"
+    }
+  ],
+  "conclusion": "Aprende a utilizar árboles de decisión para mejorar la precisión de tus modelos de aprendizaje automático.",
+  "descripcion": "Los árboles de decisión son un método poderoso para la predicción, pero también pueden ser susceptibles a la sobreajuste. ¿Cómo puedes utilizarlos para mejorar tu modelo de aprendizaje automático?",
+  "hashtags": [
+    "#MachineLearning",
+    "#DecisionTrees",
+    "#PredictiveAnalytics"
+  ]
+}

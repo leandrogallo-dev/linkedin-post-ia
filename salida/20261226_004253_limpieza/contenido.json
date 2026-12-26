@@ -1,0 +1,29 @@
+{
+  "titulo": "Limpieza de Datos: Transformando Datos Mismos",
+  "subtitulo": "Transforma tu datos con los 4 pasos clave para una limpieza efectiva.",
+  "tarjetas": [
+    {
+      "titulo": "Revisar duplicados",
+      "texto": "Elimina duplicados para no repetir datos"
+    },
+    {
+      "titulo": "Revisar faltantes",
+      "texto": "Asegúrate de no perder información"
+    },
+    {
+      "titulo": "Revisar tipos de datos",
+      "texto": "Convierte datos inexactos en datos precisos"
+    },
+    {
+      "titulo": "Revisar valores atípicos",
+      "texto": "Evita errores por anomalías en tus datos"
+    }
+  ],
+  "conclusion": "Limpia tus datos para obtener resultados más precisos.",
+  "descripcion": "Transforma tus datos con los 4 pasos clave para una limpieza efectiva. Revisa duplicados, faltantes, tipos de datos y valores atípicos. Documenta cada transformación para recordar el proceso. Limpia tus datos para obtener resultados más precisos.",
+  "hashtags": [
+    "datacleaning",
+    "datascience",
+    "dataquality"
+  ]
+}

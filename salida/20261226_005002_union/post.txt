@@ -1,0 +1,3 @@
+¿Sabías que hay dos formas de combinar resultados en SQL? UNION y UNION ALL. UNION elimina duplicados, mientras UNION ALL no lo hace y suele ser más rápido. ¿Cuál es más adecuado para tu proyecto?
+
+#sql #db #programming

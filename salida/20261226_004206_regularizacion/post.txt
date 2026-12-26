@@ -1,0 +1,3 @@
+En este post, exploramos los conceptos de Regularización L1 y L2, comprenderás cómo funcionan y cómo puedes utilizarlos para mejorar tu previsión. ¡No te rindas ante el sobreajuste y encuentra el camino hacia la previsión Útil!
+
+#RegularizaciónL1 #RegularizaciónL2 #PrevisiónRobuste #ModelosPredecentes #Sobreajuste

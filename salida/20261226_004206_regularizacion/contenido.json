@@ -1,0 +1,31 @@
+{
+  "titulo": "Regularización L1 y L2: El Camino hacia la Previsión Útil",
+  "subtitulo": "¿Qué son y cómo funcionan?",
+  "tarjetas": [
+    {
+      "titulo": "L1: Coeficientes en Cero",
+      "texto": "L1 regulariza los coeficientes, dejando algunos en cero para simplificar la predicción."
+    },
+    {
+      "titulo": "L2: Ajusta sin Anular",
+      "texto": "L2 regulariza de manera más lenta, achicando los coeficientes sin anularlos, mejorando la previsión."
+    },
+    {
+      "titulo": "Sobreajuste: Un Riesgo Perigoso",
+      "texto": "Ambas técnicas reducen el sobreajuste, mejorando la precisión y generalización de modelos."
+    },
+    {
+      "titulo": "Conclusión: Una Relación Profunda",
+      "texto": "El uso de Regularización L1 y L2 es clave para construir modelos predecentes robustos y eficaces."
+    }
+  ],
+  "conclusion": "Recuerda: Regularización L1 y L2 son tu aliado en la construcción de modelos predecentes robustos.",
+  "descripcion": "En este post, exploramos los conceptos de Regularización L1 y L2, comprenderás cómo funcionan y cómo puedes utilizarlos para mejorar tu previsión. ¡No te rindas ante el sobreajuste y encuentra el camino hacia la previsión Útil!",
+  "hashtags": [
+    "#RegularizaciónL1",
+    "#RegularizaciónL2",
+    "#PrevisiónRobuste",
+    "#ModelosPredecentes",
+    "#Sobreajuste"
+  ]
+}

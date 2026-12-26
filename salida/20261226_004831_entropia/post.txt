@@ -1,0 +1,3 @@
+¿Qué es la Entropía? La entropía es una medida fundamental en la comprensión de la información y la estadística. Mide la incertidumbre en datos binarios. La relación entre la probabilidad y la entropía es fundamental en la teoría de la información. En el Big Data, la entropía se convierte en una herramienta poderosa para analizar y comprender la información. La entropía no solo se usa para entender la incertidumbre en datos binarios, sino que también tiene aplicaciones en la codificación y la optimización de datos. La entropía es una herramienta clave para comprender la incertidumbre en datos binarios y su aplicación en el Big Data.
+
+#Entropía #BigData #Incertidumbre #Información #TeoríaDeLaInfo #Probabilidad

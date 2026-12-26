@@ -1,0 +1,3 @@
+Transforma tus datos con los 4 pasos clave para una limpieza efectiva. Revisa duplicados, faltantes, tipos de datos y valores atípicos. Documenta cada transformación para recordar el proceso. Limpia tus datos para obtener resultados más precisos.
+
+#datacleaning #datascience #dataquality

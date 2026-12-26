@@ -1,0 +1,29 @@
+{
+  "titulo": "Change Data Capture (CDC): Una Herramienta Crucial para la Gestión de",
+  "subtitulo": "Datos de Transición",
+  "tarjetas": [
+    {
+      "titulo": "CDC: Captura de Cambios Recientes",
+      "texto": "CDC se encarga de recolectar y replicar solo las modificaciones recientes en las tablas de la base de datos."
+    },
+    {
+      "titulo": "CDC: Evita la Reduplicación de Datos",
+      "texto": "Evita la copia de datos innecesarias, manteniendo la precisión y la eficiencia del sistema."
+    },
+    {
+      "titulo": "CDC: Simplifica la Gestión de Datos",
+      "texto": "Simplifica la gestión de datos, ya que solo se recolectan y replican los cambios, lo que reduce el uso de recursos."
+    },
+    {
+      "titulo": "CDC: Mejora la Relojería de Datos",
+      "texto": "Mejora la precisión y la eficiencia de la relacción de datos, asegurando la confiabilidad y la consistencia de la información."
+    }
+  ],
+  "conclusion": "Recuerda: CDC es tu aliado en la gestión de datos, asegurando la precisión y la eficiencia de tu sistema.",
+  "descripcion": "La Change Data Capture, o CDC, es una herramienta clave para la gestión de datos. Captura solo las modificaciones recientes en las tablas, evitando la reduplicación de datos y simplificando la gestión de datos. CDC mejora la precisión y la eficiencia de la relacción de datos, manteniendo la confiabilidad y la consistencia de la información. Aprende a usar CDC para mejorar tu sistema de datos.",
+  "hashtags": [
+    "#CDC",
+    "#ChangeDataCapture",
+    "#DataManagement"
+  ]
+}

@@ -1,0 +1,45 @@
+"""Paletas. Para crear una: fondo, panel, texto (sobre panel), titulo y suave (sobre fondo),
+borde (conclusión) y 4 acentos oscuros (llevan números blancos)."""
+
+_CAMPOS = ("fondo", "panel", "texto", "titulo", "suave", "borde", "acentos")
+
+_P = {
+    "noche": ("#101A33", "#FFFFFF", "#14213D", "#FFFFFF", "#B8C4E0", "#FFC53D",
+              ["#2F6FED", "#0E9F6E", "#8B46D6", "#D9480F"]),
+    "claro": ("#F3F6FA", "#FFFFFF", "#1F2937", "#111827", "#4B5563", "#BE185D",
+              ["#BE185D", "#0F766E", "#4338CA", "#B45309"]),
+    "bosque": ("#0F2E24", "#F1F7F2", "#12372A", "#F1F7F2", "#A7C4B5", "#E9C46A",
+               ["#2D6A4F", "#1D6F8C", "#8A5A2B", "#9B2C4D"]),
+    "violeta": ("#2B1055", "#FBF8FF", "#2B1055", "#FFFFFF", "#D6C6F5", "#4DE1C1",
+                ["#7B2FF7", "#C2257E", "#2563C9", "#0B7A75"]),
+    "amarillo": ("#FFD43B", "#FFFFFF", "#15233B", "#15233B", "#3D4A63", "#15233B",
+                 ["#15233B", "#1D4ED8", "#B91C1C", "#0F766E"]),
+    "oceano": ("#06384A", "#F0FAFC", "#083344", "#FFFFFF", "#A5D8E6", "#FF8A65",
+               ["#0E7490", "#1D4ED8", "#047857", "#C2410C"]),
+    "coral": ("#FFE3DC", "#FFFFFF", "#3B1F2B", "#3B1F2B", "#6E4A58", "#C2334D",
+              ["#C2334D", "#6D28D9", "#0F766E", "#A14A06"]),
+    "grafito": ("#262A30", "#F5F5F4", "#1C1F24", "#FFFFFF", "#B9BEC7", "#A3E635",
+                ["#3F6212", "#0369A1", "#9D174D", "#854D0E"]),
+    "menta": ("#D9F5E8", "#FFFFFF", "#10362B", "#10362B", "#38604F", "#0F766E",
+              ["#0F766E", "#1E40AF", "#7E22CE", "#9F1239"]),
+    "vino": ("#4A0E2E", "#FFF5F8", "#3A0B24", "#FFFFFF", "#E8BFD0", "#FFB703",
+             ["#9D174D", "#5B21B6", "#155E75", "#9A3412"]),
+    "cielo": ("#CFE8FF", "#FFFFFF", "#0B2545", "#0B2545", "#35557A", "#1D4ED8",
+              ["#1D4ED8", "#0F766E", "#BE123C", "#6D28D9"]),
+    "papel": ("#FFFFFF", "#F1F3F5", "#111111", "#111111", "#555555", "#111111",
+              ["#111111", "#C1121F", "#1D4ED8", "#2F6B2F"]),
+    "carbon": ("#111315", "#FFFFFF", "#17191C", "#FFFFFF", "#B5BAC1", "#F59E0B", ['#B45309', '#0369A1', '#15803D', '#BE123C']),
+    "lavanda": ("#EDE7FF", "#FFFFFF", "#271A4D", "#271A4D", "#574A82", "#6D28D9", ['#6D28D9', '#A21CAF', '#1D4ED8', '#0F766E']),
+    "durazno": ("#FFD8B5", "#FFF9F3", "#43210E", "#43210E", "#6E4128", "#9A3412", ['#9A3412', '#9F1239', '#166534', '#1E40AF']),
+    "marino": ("#0A1F44", "#EAF1FF", "#0A1F44", "#FFFFFF", "#AFC3EA", "#38BDF8", ['#1D4ED8', '#0F766E', '#7C3AED', '#BE185D']),
+    "rojo": ("#8F1D1D", "#FFF5F5", "#450A0A", "#FFFFFF", "#FFD0D0", "#FDE047", ['#991B1B', '#9A3412', '#1E3A8A', '#14532D']),
+    "turquesa": ("#0F766E", "#F0FDFA", "#134E4A", "#FFFFFF", "#CCFBF1", "#FDE68A", ['#115E59', '#1E40AF', '#86198F', '#9A3412']),
+    "arena": ("#EFE6D2", "#FFFDF7", "#33291A", "#33291A", "#655639", "#7C5A14", ['#7C5A14', '#1F6F5C', '#8A2F2F', '#3B4E8C']),
+    "neon": ("#0B0B16", "#171728", "#EDEDFF", "#FFFFFF", "#A9A9CC", "#22D3EE", ['#7E22CE', '#0E7490', '#BE185D', '#4D7C0F']),
+    "rosa": ("#FFD6E7", "#FFFFFF", "#4A0D2B", "#4A0D2B", "#7A3556", "#BE185D", ['#BE185D', '#7E22CE', '#0369A1', '#B45309']),
+    "oliva": ("#3D4418", "#F9FAEF", "#2A2F10", "#FFFFFF", "#DCE3B0", "#FACC15", ['#4D5B12', '#92400E', '#155E75', '#831843']),
+    "gris": ("#E5E7EB", "#FFFFFF", "#111827", "#111827", "#4B5563", "#374151", ['#1F2937', '#2563EB', '#059669', '#DC2626']),
+    "indigo": ("#312E81", "#EEF2FF", "#1E1B4B", "#FFFFFF", "#C7D2FE", "#F472B6", ['#4338CA', '#0F766E', '#BE185D', '#B45309']),
+}
+
+ESTILOS = {nombre: dict(zip(_CAMPOS, v)) for nombre, v in _P.items()}

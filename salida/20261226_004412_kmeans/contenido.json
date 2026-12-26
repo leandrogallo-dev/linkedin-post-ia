@@ -1,0 +1,30 @@
+{
+  "titulo": "Clustering con K-Means: Agrupa Datos sin Etiquetas alrededor de Centró",
+  "subtitulo": "¿Qué es el K-Means Clustering?",
+  "tarjetas": [
+    {
+      "titulo": "K-Means Clustering",
+      "texto": "Agrupa datos sin etiquetas alrededor de k centroides."
+    },
+    {
+      "titulo": "Elegir k",
+      "texto": "Elegir k es clave para el éxito del algoritmo."
+    },
+    {
+      "titulo": "Escalar Variables",
+      "texto": "Variables deben escalar para evitar problemas de interpretación."
+    },
+    {
+      "titulo": "Agrupa Datos",
+      "texto": "Agrupa datos de forma eficiente y rápida."
+    }
+  ],
+  "conclusion": "¿Qué es el K-Means Clustering?",
+  "descripcion": "El K-Means Clustering es un algoritmo de aprendizaje automático utilizado para agrupar datos sin etiquetas. Este post te explica cómo elegir k, escalar variables y agrupar datos de forma eficiente. ¿Qué es el K-Means Clustering? ¿Cómo funciona este algoritmo y cómo puedes aplicarlo en tu negocio?",
+  "hashtags": [
+    "clustering",
+    "k-means",
+    "data-analysis",
+    "machine-learning"
+  ]
+}

@@ -1,0 +1,3 @@
+La Change Data Capture, o CDC, es una herramienta clave para la gestión de datos. Captura solo las modificaciones recientes en las tablas, evitando la reduplicación de datos y simplificando la gestión de datos. CDC mejora la precisión y la eficiencia de la relacción de datos, manteniendo la confiabilidad y la consistencia de la información. Aprende a usar CDC para mejorar tu sistema de datos.
+
+#CDC #ChangeDataCapture #DataManagement

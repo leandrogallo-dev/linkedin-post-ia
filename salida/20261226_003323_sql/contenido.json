@@ -1,0 +1,31 @@
+{
+  "titulo": "¿Cuál es la diferencia entre DELETE y TRUNCATE en SQL?",
+  "subtitulo": "¿Qué es lo que realmente ocurre?",
+  "tarjetas": [
+    {
+      "titulo": "¿Qué hace DELETE?",
+      "texto": "Borra filas específicas de la tabla."
+    },
+    {
+      "titulo": "¿Qué hace TRUNCATE?",
+      "texto": "Vacia la tabla, eliminando todas las filas y reiniciando la secuencia de IDENTITY."
+    },
+    {
+      "titulo": "¿Qué hace DELETE?",
+      "texto": "No admite WHERE, pero registra cada fila borrada."
+    },
+    {
+      "titulo": "¿Qué hace TRUNCATE?",
+      "texto": "Admite WHERE, pero no registra filas borradas."
+    }
+  ],
+  "conclusion": "Recuerda que TRUNCATE es más rápido y puede revertirse dentro de una transacción.",
+  "descripcion": "¿Cuál es el mejor método para vaciar una tabla en SQL? TRUNCATE o DELETE? Explora las diferencias entre ambos métodos en este post sobre DELETE vs TRUNCATE en SQL.",
+  "hashtags": [
+    "sql",
+    "delete",
+    "truncate",
+    "sqlserver",
+    "database"
+  ]
+}
